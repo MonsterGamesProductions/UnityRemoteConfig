@@ -12,6 +12,7 @@
     "resume_interstitial": 1,
     "restartpause_interstitial": 0,
     "menupause_interstitial": 0,
+    "adaptive_banner": 0,
     "controlscheck": 1
   },
   "ios": {
