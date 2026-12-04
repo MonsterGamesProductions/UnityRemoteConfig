@@ -5,7 +5,7 @@
   "android": {
     "versioncontrol": "2.3.5",
     "all_remoteads_show": 0,
-    "testad": 0,
+    "testad": 2,
     "menubutton_interstitial": 0,
     "menubackbutton_interstitial": 1,
     "menuquitbutton_interstitial": 0,
