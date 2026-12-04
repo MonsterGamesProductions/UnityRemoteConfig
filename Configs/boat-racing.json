@@ -5,14 +5,14 @@
   "android": {
     "versioncontrol": "2.3.5",
     "all_remoteads_show": 0,
-    "testad": 2,
+    "testad": 0,
     "menubutton_interstitial": 2,
     "menubackbutton_interstitial": 1,
-    "menuquitbutton_interstitial": 0,
+    "menuquitbutton_interstitial": 1,
     "resume_interstitial": 1,
-    "restartpause_interstitial": 0,
-    "menupause_interstitial": 0,
-    "adaptive_banner": 0,
+    "restartpause_interstitial": 1,
+    "menupause_interstitial": 1,
+    "adaptive_banner": 1,
     "controlscheck": 1
   },
   "ios": {
