@@ -3,7 +3,7 @@
   "enabled": true,
   "force_update": false,
   "android": {
-    "versioncontrol": "1.5.6",
+    "versioncontrol": "1.5.7",
     "all_remoteads_show": 0,
     "testad": 0,
     "menubutton_interstitial": 2,
